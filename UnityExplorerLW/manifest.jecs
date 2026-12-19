@@ -1,7 +1,7 @@
 ﻿ID: FoxFireFive.UnityExplorerLW
 Name: Unity Explorer for Logic World
 Author: FoxFireFive
-Version: 1.0.0
+Version: 1.0.1
 Priority: 0
 Type: ClientOnly
 ClientDependencies:
